@@ -6,7 +6,9 @@ The Resource Functions I have developed for the [Wolfram Function Repository](ht
 
   * [PartitionWhile](https://resources.wolframcloud.com/FunctionRepository/resources/PartitionWhile/): partition a list by a condition on the sublists;
 
-  * [LeafComplexity](https://resources.wolframcloud.com/FunctionRepository/resources/LeafComplexity/): compute a sum or other complexity measure over all atoms of an expression.
+  * [LeafComplexity](https://resources.wolframcloud.com/FunctionRepository/resources/LeafComplexity/): compute a sum or other complexity measure over all atoms of an expression;
+
+  * [SpecializeDownValues](https://resources.wolframcloud.com/FunctionRepository/resources/SpecializeDownValues/): partially evaluate a function and specialize its definition.
 
 * Functions for data manipulation and analysis:
 
