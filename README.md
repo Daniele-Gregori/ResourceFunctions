@@ -26,6 +26,8 @@ The Resource Functions I have developed for the [Wolfram Function Repository](ht
 
   * [ComplexRange](https://resources.wolframcloud.com/FunctionRepository/resources/ComplexRange/): generate a range of complex numbers;
 
+  * [ComplexityRange](https://resources.wolframcloud.com/FunctionRepository/resources/ComplexityRange/): generate ranges of numbers bounded by complexity;
+
   * [FindClosedForm](https://resources.wolframcloud.com/FunctionRepository/resources/FindClosedForm/): search for a formula that yields a given number (also in a [separate repository](https://github.com/Daniele-Gregori/FindClosedForm));
  
   * [ODENormalForm](https://resources.wolframcloud.com/FunctionRepository/resources/ODENormalForm/): transform a differential equation into normal form;
